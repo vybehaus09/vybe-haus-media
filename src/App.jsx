@@ -133,7 +133,7 @@ function App() {
 
   return <>
     <header className="site-header"><div className="wrap"><nav aria-label="Primary navigation">
-      <button className="logo-button" onClick={() => goTo('top')} aria-label="VYBE HAUS MEDIA home"><img src="/vybe-haus-logo-dark-transparent.png" alt="VYBE HAUS MEDIA" /></button>
+      <button className="logo-button" onClick={() => goTo('top')} aria-label="VYBE HAUS MEDIA home"><img src="/vybehaus_3d_logo_whitebg.png" alt="VYBE HAUS MEDIA" /></button>
       <button ref={menuToggleRef} className="burger" onClick={() => setMenuOpen((open) => !open)} aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-controls="primary-navigation" aria-expanded={menuOpen}>
         <span className="burger-icon" aria-hidden="true">{menuOpen ? '×' : '☰'}</span>
       </button>
@@ -169,7 +169,37 @@ function App() {
       <section id="contact" tabIndex="-1"><div className="wrap contact-grid"><div className="contact-copy reveal"><p className="eyebrow">05 / LET'S WORK</p><h2>Let's build your next campaign</h2><p className="lead">Whether you're a brand ready to launch a campaign or a creator looking for your next partnership, send us a few details and we'll take it from there.</p></div><Card as="div" className="form-shell reveal">{submitted ? <div className="form-success" role="status"><strong>Thanks! Your brief is in.</strong><p>We will get back to you shortly.</p><Button onClick={() => setSubmitted(false)}>Send another brief <Arrow /></Button></div> : <form onSubmit={submit}><div className="form-row"><label>Your name<input name="name" required autoComplete="name" /></label><label>Brand<input name="brand" required /></label></div><div className="form-row"><label>Email<input type="email" name="email" required autoComplete="email" /></label><label>Phone<input type="tel" name="phone" autoComplete="tel" /></label></div><label>Tell us about your goal<textarea name="msg" rows="5" required /></label>{formError && <p className="form-error" role="alert">{formError}</p>}<Button variant="primary" type="submit" disabled={submitting}>{submitting ? 'Sending...' : 'Send brief'} {!submitting && <Arrow />}</Button></form>}</Card></div></section>
     </main>
 
-    <footer><div className="wrap footer-layout"><div><button className="logo-button footer-logo" onClick={() => goTo('top')} aria-label="VYBE HAUS MEDIA home"><img src="/vybe-haus-logo-light-transparent.png" alt="VYBE HAUS MEDIA" /></button><p className="footer-note">Creator-powered marketing for brands that want to be impossible to ignore.</p></div><div className="footer-links"><div><button onClick={() => goTo('services')}>Services</button><button onClick={() => goTo('process')}>How it works</button><button onClick={() => goTo('brands')}>For brands</button><button onClick={() => goTo('creators')}>For creators</button></div><div className="footer-contact-social"><div className="footer-contact"><strong>Contact Details:</strong><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=collab@vybehausmedia.com" target="_blank" rel="noopener noreferrer">Email: collab@vybehausmedia.com</a><span>Phone: +91 8237159575</span></div><div className="footer-social"><a href="https://www.instagram.com/vybehaus_media/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="/insta.png" alt="Instagram" /></a><a href="https://www.linkedin.com/in/vybe-haus-media-98218244a?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="/Linked.svg" alt="LinkedIn" /></a></div></div></div></div><div className="wrap footer-bottom">© {new Date().getFullYear()} VYBE HAUS MEDIA <span>WHERE CREATORS BELONG</span></div></footer>
+    <footer>
+      <div className="wrap footer-layout">
+        <div>
+          <button className="logo-button footer-logo" onClick={() => goTo('top')} aria-label="VYBE HAUS MEDIA home">
+            <img src="/vybehaus_3d_logo_darkbg_transparent.png" alt="VYBE HAUS MEDIA" />
+          </button>
+          <p className="footer-note">Creator-powered marketing for brands that want to be impossible to ignore.</p>
+        </div>
+        <div className="footer-links">
+          <div>
+            <button onClick={() => goTo('services')}>Services</button>
+            <button onClick={() => goTo('process')}>How it works</button>
+            <button onClick={() => goTo('brands')}>For brands</button>
+            <button onClick={() => goTo('creators')}>For creators</button>
+          </div>
+          <div className="footer-contact-social">
+            <div className="footer-contact">
+              <strong>Contact Details:</strong>
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=collab@vybehausmedia.com" target="_blank" rel="noopener noreferrer">Email: collab@vybehausmedia.com</a>
+              <span>Phone: +91 8237159575</span>
+            </div>
+            <div className="footer-social">
+              <a href="https://www.instagram.com/vybehaus_media/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="/insta.png" alt="Instagram" /></a>
+              <a href="https://www.linkedin.com/in/vybe-haus-media-98218244a?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="/Linked.svg" alt="LinkedIn" /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="wrap footer-bottom">© {new Date().getFullYear()} VYBE HAUS MEDIA <span>WHERE CREATORS BELONG</span></div>
+    </footer>
+
   </>;
 }
 
